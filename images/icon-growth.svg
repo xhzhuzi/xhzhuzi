@@ -1,0 +1,9 @@
+<svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Marketing Growth</title>
+  <desc id="d">Icon for marketing planning and growth</desc>
+  <rect x="10" y="40" width="10" height="20" rx="2" fill="#1f4f6b"/>
+  <rect x="26" y="32" width="10" height="28" rx="2" fill="#2f6f8f"/>
+  <rect x="42" y="22" width="10" height="38" rx="2" fill="#3d8fb8"/>
+  <path d="M12 26l14-8 12 6 20-14" stroke="#f6d365" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 10h8v8" stroke="#f6d365" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Mobile App Management</title>
+  <desc id="d">Icon for mobile management application services</desc>
+  <rect x="18" y="8" width="36" height="56" rx="8" fill="#102a43"/>
+  <rect x="24" y="16" width="24" height="34" rx="3" fill="#e9ecef"/>
+  <circle cx="36" cy="56" r="3" fill="#f6d365"/>
+  <path d="M10 34h6M56 34h6" stroke="#f6d365" stroke-width="3" stroke-linecap="round"/>
+</svg>
